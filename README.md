@@ -16,3 +16,30 @@ git clone <URL של הריפוזיטורי>
 cd <שם התיקייה שהורדת>
 שלב 1 – יצירת סביבה וירטואלית
 כדי ליצור סביבה וירטואלית חדשה:
+
+שלב 1 – יצירת סביבה וירטואלית
+
+python -m venv venv
+
+הפעלה:
+
+venv\Scripts\activate
+
+שלב 2 – התקנת ספריות
+.1 התקנת ספרייה ליצירת קובץ PyInstaller – exe:
+
+pip install pyinstaller
+
+.2 בדיקת ההתקנה:
+
+pyinstaller --version
+
+.3 בדיקת הרצה של המשחק מתוך הסביבה הווירטואלית
+שלב 3 – יצירת קובץ exe
+
+pyinstaller --onefile main.py
+
+בדיקת הרצת הקובץ שנוצר
+שלב 4 – קובץ txt.requirements
+
+pip freeze > requirements.txt
